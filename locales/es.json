@@ -1408,6 +1408,7 @@
         "meter_trend": "Tendencia",
         "trend_now": "Ahora",
         "meter_analog": "Analógico",
+        "meter_minimal": "Mínimo",
         "manual": "Manual",
         "junction_mcu_startup": {
             "full": "MCU al arrancar",
